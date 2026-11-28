@@ -1,9 +1,8 @@
- Team Bugmaker
-
 <p align="center">
   <img src="./assets/logo.png" width="720" alt="Team Bugmaker Logo" />
 </p>
 <p align="center">
+ <h3>Team_Bugmaker</h3>
   <b>School Developer Team · Seokjeok Middle School</b>
 </p>
 <p align="center">
@@ -56,5 +55,5 @@ Project	Description
   <img src="https://img.shields.io/badge/BUILT_BY-BUGMAKER-B7FF00?style=for-the-badge&labelColor=111111" />
 </p>
 <p align="center">
-  <sub>© 2026 Team Bugmaker</sub>
+  <sub>© 2026 Team_Bugmaker</sub>
 </p>
