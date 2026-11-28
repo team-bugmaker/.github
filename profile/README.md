@@ -58,9 +58,5 @@
 ---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT_BY-BUGMAKER-B7FF00?style=for-the-badge&labelColor=111111" />
-</p>
-
-<p align="center">
   <sub>© 2026 Team_Bugmaker</sub>
 </p>
