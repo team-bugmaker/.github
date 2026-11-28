@@ -1,5 +1,3 @@
-# Team_Bugmaker
-
 <p align="center">
   <img src="./assets/logo.png" width="720" alt="Team Bugmaker Logo" />
 </p>
