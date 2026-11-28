@@ -16,7 +16,7 @@
 
 About
 
-석적중학교 소속 개발 동아리 Team Bugmaker.
+석적중학교 소속 개발 동아리 :: Team_Bugmaker
 
 웹, Python, 게임 개발, UI/UX 등 다양한 분야를 탐구하고 아이디어를 직접 구현합니다.
 
