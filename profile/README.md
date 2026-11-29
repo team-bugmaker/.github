@@ -1,9 +1,5 @@
 <p align="center">
-  <img
-  src="https://raw.githubusercontent.com/조직명/.github/main/profile/assets/logo.png"
-  width="720"
-  alt="Team Bugmaker Logo"
-  />
+  <img src="./assets/logo.png" width="720" alt="Team Bugmaker Logo" />
 </p>
 
 <h3 align="center">Team_Bugmaker</h3>
